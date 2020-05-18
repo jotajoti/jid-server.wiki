@@ -119,7 +119,7 @@ Response will be similar to:
         "userid": "13b579ee-fcb8-409b-83f3-e1ce96935276",
         "jid": "5dk17j",
         "country": "dk",
-        "created": "2020-05-18 20:54:43"
+        "created": "2019-10-18T16:26:50+02:00"
     },
     "errorCode": null,
     "error": null

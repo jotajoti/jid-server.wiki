@@ -88,7 +88,12 @@ The response will be similar to:
     "totals": {
         "jids": 10,
         "unique": 7,
-        "countries": 3
+        "countries": 3,
+        "change": {
+            "jids": 4,
+            "unique": 1,
+            "countries": 0
+        }
     },
     "error": null,
     "errorCode": null

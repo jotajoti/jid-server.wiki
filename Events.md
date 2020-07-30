@@ -8,8 +8,8 @@ Messages are received by connecting a socket.io-client to the API server and lis
 ```
 import socketIOClient from "socket.io-client";
 
-const socket = socketIOClient('http://**jid-server**:**4000**');
-socket.on("**new jid**", data => {
+const socket = socketIOClient('http://jid-server:4000');
+socket.on("new jid", data => {
     console.log("Message received: "+JSON.stringify(data));
 });
 ```

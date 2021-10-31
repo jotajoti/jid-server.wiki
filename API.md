@@ -101,6 +101,8 @@ The response will be similar to:
 ```
 
 # Admins
+
+## Create admin
 Admins can be created using the API:
 
 ```
@@ -110,6 +112,17 @@ POST /admins
 	"email": "zaphod@president.universe",
 	"password": "Pan-Galactic Gargle Blaster",
 	"phone": "+44 1978 1980"
+}
+```
+
+Response will be similar to:
+```
+{
+    "id": "bb115c88-b404-4ebe-9297-e8fb9524285f",
+    "created": true,
+    "token": "eyJhbGciOiJ...ETCcfoKZ6xA4bZuw",
+    "error": null,
+    "errorCode": null
 }
 ```
 

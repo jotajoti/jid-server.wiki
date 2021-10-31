@@ -100,6 +100,19 @@ The response will be similar to:
 }
 ```
 
+# Admins
+Admins can be created using the API:
+
+```
+POST /admins
+{
+	"name": "Zaphod Beeblebrox",
+	"email": "zaphod@president.universe",
+	"password": "Pan-Galactic Gargle Blaster",
+	"phone": "+44 1978 1980"
+}
+```
+
 # Users
 Users can be created using the API:
 

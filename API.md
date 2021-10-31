@@ -126,7 +126,7 @@ Response will be similar to:
 }
 ```
 
-## Admin login
+## Login
 Once the admin is created you can use the token returned from "Create admin" or you can fetch a new token like this:
 
 ```
@@ -141,12 +141,11 @@ Response will be similar to:
 ```
 {
     "successful": true,
-    "token": "eyJhbGciOiJ...zdOUex7uEFQjf-Kw",
+    "token": "eyJhbGciOiJ...ZqS0Gj48ifOUew04",
     "errorCode": null,
     "error": null
 }
 ```
-
 
 # Users
 Users can be created using the API:

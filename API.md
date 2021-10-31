@@ -126,6 +126,28 @@ Response will be similar to:
 }
 ```
 
+## Admin login
+Once the admin is created you can use the token returned from "Create admin" or you can fetch a new token like this:
+
+```
+POST /admins/login
+{
+	"email": "zaphod@president.universe",
+	"password": "Pan-Galactic Gargle Blaster"
+}
+```
+
+Response will be similar to:
+```
+{
+    "successful": true,
+    "token": "eyJhbGciOiJ...zdOUex7uEFQjf-Kw",
+    "errorCode": null,
+    "error": null
+}
+```
+
+
 # Users
 Users can be created using the API:
 

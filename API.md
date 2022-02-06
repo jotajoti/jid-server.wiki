@@ -147,6 +147,28 @@ Response will be similar to:
 }
 ```
 
+## Create location
+Admins can create new locations using the API:
+
+```
+POST /locations
+{
+	"year": 2022,
+	"jid": "5gb75n",
+	"name": "Magrathea 2022"
+}
+```
+
+Response will be similar to:
+```
+{
+    "id": "79b42f6d-bfa2-49e9-ab07-542359864877",
+    "created": true,
+    "errorCode": null,
+    "error": null
+}
+```
+
 # Users
 Users can be created using the API:
 

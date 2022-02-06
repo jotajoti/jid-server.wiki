@@ -148,7 +148,7 @@ Response will be similar to:
 ```
 
 ## Create location
-Admins can create new locations using the API:
+Admins can create new locations using the API (needs to be logged in as Admin first):
 
 ```
 POST /locations
@@ -170,7 +170,7 @@ Response will be similar to:
 ```
 
 ## Show locations
-Admins can fetch their own locations using the API:
+Admins can fetch their own locations using the API (needs to be logged in as Admin first):
 
 ```
 GET /locations

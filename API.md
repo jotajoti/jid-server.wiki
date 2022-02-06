@@ -169,6 +169,39 @@ Response will be similar to:
 }
 ```
 
+## Show locations
+Admins can fetch their own locations using the API:
+
+```
+GET /locations
+```
+
+Response will be similar to:
+```
+{
+    "locations": [
+        {
+            "id": "79b42f6d-bfa2-49e9-ab07-542359864877",
+            "year": 2022,
+            "jid": "5GB13D",
+            "name": "Guildford",
+            "owner": "d4db6e5d-b5a3-4e8c-b1a4-8fbbadda9b0d",
+            "created": "2022-01-24 15:13:04"
+        },
+        {
+            "id": "dd938fb3-dbdc-41f0-a93a-52ce7a65cd42",
+            "year": 2022,
+            "jid": "5GB25E",
+            "name": "London",
+            "owner": "d4db6e5d-b5a3-4e8c-b1a4-8fbbadda9b0d",
+            "created": "2022-01-31 16:25:35"
+        }
+    ],
+    "errorCode": null,
+    "error": null
+}
+```
+
 # Users
 Users can be created using the API:
 

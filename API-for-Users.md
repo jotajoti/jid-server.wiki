@@ -1,16 +1,31 @@
-# Users
+# Find User
+Check whether a username is in use:
+
+```
+GET /api/locations/:location/users/:name
+```
+
+Response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/users/arthur will be similar to:
+```
+{
+    "found": true,
+    "error": null,
+    "errorCode": null
+}
+```
+
+# Create User
 Users can be created using the API:
 
 ```
-POST /createUser
+POST /api/locations/:location/users
 {
-	"name": "Arthur Dent",
-	"username": "adent",
+	"name": "Arthur",
 	"password": "THGTTG-42"
 }
 ```
 
-Response will be similar to:
+Response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/users will be similar to:
 ```
 {
     "id": "13b579ee-fcb8-409b-83f3-e1ce96935276",
@@ -21,17 +36,17 @@ Response will be similar to:
 }
 ```
 
-Once the user is create you can use the token returned from createUser or you can fetch a new token like this:
+Once the user is create you can use the token returned from user creation or you can fetch a new token like this:
 
 ```
-POST /login
+POST /api/locations/:location/users/login
 {
-	"username": "adent",
+	"name": "Arthur",
 	"password": "THGTTG-42"
 }
 ```
 
-Response will be similar to:
+Response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/users/login will be similar to:
 ```
 {
     "successful": true,

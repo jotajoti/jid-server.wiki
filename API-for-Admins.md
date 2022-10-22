@@ -65,7 +65,7 @@ Response will be similar to:
 }
 ```
 
-# Show locations
+# Get locations
 Admins can fetch their own locations using the API (needs to be logged in as Admin first):
 
 ```

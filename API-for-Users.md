@@ -36,6 +36,8 @@ Response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/users will be s
 }
 ```
 
+#Login
+
 Once the user is create you can use the token returned from user creation or you can fetch a new token like this:
 
 ```

@@ -69,7 +69,7 @@ Response will be similar to:
 Admins can fetch their own locations using the API (needs to be logged in as Admin first):
 
 ```
-GET /locations
+GET /api/locations
 ```
 
 Response will be similar to:
@@ -79,7 +79,8 @@ Response will be similar to:
         {
             "id": "79b42f6d-bfa2-49e9-ab07-542359864877",
             "year": 2022,
-            "jid": "5GB13D",
+            "jid": "5gb13d",
+            "country": "gb",
             "name": "Guildford",
             "owner": "d4db6e5d-b5a3-4e8c-b1a4-8fbbadda9b0d",
             "created": "2022-01-24 15:13:04"
@@ -87,7 +88,8 @@ Response will be similar to:
         {
             "id": "dd938fb3-dbdc-41f0-a93a-52ce7a65cd42",
             "year": 2022,
-            "jid": "5GB25E",
+            "jid": "5gb25e",
+            "country": "gb",
             "name": "London",
             "owner": "d4db6e5d-b5a3-4e8c-b1a4-8fbbadda9b0d",
             "created": "2022-01-31 16:25:35"

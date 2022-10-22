@@ -1,12 +1,36 @@
-The jid-server API has 4 endpoints for now:
+The jid-server API has the following endpoints:
+
+# Location search
+You can search for locations by Jid without being logged in:
+
+```
+GET /api/locations/:jid
+```
+
+Response for /api/locations/5gb75n will be similar to:
+```
+{
+    "location": {
+        "id": "79b42f6d-bfa2-49e9-ab07-542359864877",
+        "year": 2022,
+        "jid": "5gb75n",
+        "country": "gb",
+        "name": "Magrathea 2022",
+        "owner": "bc99c4a3-c186-4104-928d-5843c16ec69b",
+        "created": "2022-10-22 18:47:22"
+    },
+    "errorCode": null,
+    "error": null
+}
+```
 
 # Fetch stats
-Fetching stats from the jid-server requires no login and takes no parameters:
+Fetching stats from the jid-server only required the location id:
 ```
-GET /stats
+GET /api/locations/:location/stats
 ```
 
-The response will be similar to:
+The response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/stats will be similar to:
 ```
 {
     "users": [
@@ -106,10 +130,10 @@ The response will be similar to:
 Admins can be created using the API:
 
 ```
-POST /admins
+POST /api/admins
 {
 	"name": "Zaphod Beeblebrox",
-	"email": "zaphod@president.universe",
+	"email": "zaphod@president.info",
 	"password": "Pan-Galactic Gargle Blaster",
 	"phone": "+44 1978 1980"
 }
@@ -151,7 +175,7 @@ Response will be similar to:
 Admins can create new locations using the API (needs to be logged in as Admin first):
 
 ```
-POST /locations
+POST /api/locations
 {
 	"year": 2022,
 	"jid": "5gb75n",

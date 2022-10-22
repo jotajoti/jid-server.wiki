@@ -44,10 +44,14 @@ Response will be similar to:
 ```
 
 # Create location
+
 Admins can create new locations using the API (needs to be logged in as Admin first):
+
+The login token should be sent as value to the `authorization` header.
 
 ```
 POST /api/locations
+Authorization: eyJhbGciOiJ...zdOUex7uEFQjf-Kw
 {
 	"year": 2022,
 	"jid": "5gb75n",
@@ -66,10 +70,14 @@ Response will be similar to:
 ```
 
 # Get locations
+
 Admins can fetch their own locations using the API (needs to be logged in as Admin first):
+
+The login token should be sent as value to the `authorization` header.
 
 ```
 GET /api/locations
+Authorization: eyJhbGciOiJ...zdOUex7uEFQjf-Kw
 ```
 
 Response will be similar to:

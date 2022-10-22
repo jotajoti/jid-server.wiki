@@ -59,7 +59,9 @@ Response for /api/locations/79b42f6d-bfa2-49e9-ab07-542359864877/users/login wil
 ```
 
 # Send JID code
+
 Users can send JID codes to the server by using the jid endpoint.
+
 The login token should be sent as value to the `authorization` header.
 
 ```
